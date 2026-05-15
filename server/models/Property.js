@@ -52,16 +52,7 @@ const propertySchema = new mongoose.Schema({
   status: { type: String, enum: ['available', 'occupied', 'pending', 'unavailable'], default: 'available' },
   
   // Facilities & Utilities
-  facilities: [{
-    type: String,
-    enum: [
-      'Swimming Pool', 'Gym', 'Parking', 'Security Guard', 'CCTV',
-      'Playground', 'BBQ Area', 'Function Hall', 'Laundry', 'Mini Mart',
-      'Wifi', 'Air Conditioning', 'Water Heater', 'Washing Machine',
-      'Refrigerator', 'Microwave', 'TV', 'Study Table', 'Wardrobe',
-      'Kitchen Cabinet', 'Gas Stove', 'Balcony', 'Garden'
-    ]
-  }],
+  facilities: [{ type: String }],
   utilitiesProvided: [{
     type: String,
     enum: ['Electricity', 'Water', 'WiFi', 'Gas', 'Astro', 'Netflix']

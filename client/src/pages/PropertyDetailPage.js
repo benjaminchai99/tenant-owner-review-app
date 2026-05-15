@@ -27,8 +27,8 @@ export default function PropertyDetailPage() {
           api.get(`/properties/${id}`),
           api.get(`/reviews/property/${id}`)
         ]);
-        setProperty(propRes.data);
-        setReviews(revRes.data);
+        setProperty(propRes.data.property);
+        setReviews(revRes.data.reviews || revRes.data);
       } catch (err) {
         toast.error('Property not found');
         navigate('/search');

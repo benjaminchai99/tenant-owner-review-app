@@ -113,11 +113,11 @@ export default function SearchPage() {
         </select>
       </FilterSection>
       <FilterSection title="Monthly Rental (RM)">
-        <div style={{ display: 'flex', gap: 8 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           <input type="number" value={filters.minRental} onChange={e => setFilters({ ...filters, minRental: e.target.value })}
-            placeholder="Min" style={{ flex: 1, padding: '8px 12px', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-sm)', fontSize: 14 }} />
+            placeholder="Min (e.g. 500)" style={{ width: '100%', padding: '8px 12px', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-sm)', fontSize: 14 }} />
           <input type="number" value={filters.maxRental} onChange={e => setFilters({ ...filters, maxRental: e.target.value })}
-            placeholder="Max" style={{ flex: 1, padding: '8px 12px', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-sm)', fontSize: 14 }} />
+            placeholder="Max (e.g. 3000)" style={{ width: '100%', padding: '8px 12px', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-sm)', fontSize: 14 }} />
         </div>
       </FilterSection>
       <FilterSection title="Min Rating">
